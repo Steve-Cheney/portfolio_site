@@ -4,6 +4,20 @@
   var year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 
+  var toTop = document.querySelector(".to-top");
+  if (toTop) {
+    var updateToTop = function () {
+      toTop.classList.toggle("visible", window.scrollY > 500);
+    };
+    window.addEventListener("scroll", updateToTop, { passive: true });
+    updateToTop();
+    toTop.addEventListener("click", function (ev) {
+      ev.preventDefault();
+      window.scrollTo({ top: 0 });
+      history.replaceState(null, "", location.pathname + location.search);
+    });
+  }
+
   // Wrap each nucleotide in a span so CSS can color it.
   document.querySelectorAll(".seq-dna").forEach(function (el) {
     var text = el.textContent;

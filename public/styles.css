@@ -610,6 +610,37 @@ h3 {
   }
 }
 
+/* Back to top */
+.to-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 20;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-elev);
+  color: var(--heading);
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity 0.2s, transform 0.2s, visibility 0.2s, border-color 0.15s;
+}
+
+.to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.to-top:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
 /* Contact */
 .contact-list {
   list-style: none;
@@ -662,6 +693,7 @@ h3 {
 @media print {
   .site-header,
   .cta,
+  .to-top,
   .site-footer {
     display: none;
   }
