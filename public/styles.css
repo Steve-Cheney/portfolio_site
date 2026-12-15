@@ -460,6 +460,156 @@ h3 {
   font-size: 0.95rem;
 }
 
+/* Terminal */
+.term {
+  margin-top: 1.5rem;
+  border: 1px solid #3d3d3d;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #010409;
+  color: #c9d1d9;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+}
+
+.term-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 2.1rem;
+  padding: 0 0.4rem;
+  background: #2b2b2b;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.term-title {
+  position: absolute;
+  left: 3.5rem;
+  right: 6.5rem;
+  text-align: center;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: #e6e6e6;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.term-controls {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.term-ctl {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  background: #3a3a3a;
+  color: #d0d0d0;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  line-height: 1;
+}
+
+.term-body {
+  height: 22rem;
+  overflow-y: auto;
+  padding: 0.75rem 1rem;
+  line-height: 1.55;
+  cursor: text;
+}
+
+.term-line {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.term-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 1.5rem;
+}
+
+.term-cat {
+  margin: 0;
+  font: inherit;
+  color: #c9d1d9;
+}
+
+.term-input-line {
+  display: flex;
+  align-items: baseline;
+}
+
+.term-prompt {
+  white-space: pre;
+}
+
+.term-input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  caret-color: #3fb950;
+}
+
+.term-user { color: #3fb950; }
+.term-path { color: #58a6ff; }
+.term-dir { color: #58a6ff; }
+.term-file { color: #c9d1d9; }
+.term-lang { color: #d29922; }
+.term-dim { color: #8b949e; }
+.term-err { color: #f85149; }
+
+.term a {
+  color: #58a6ff;
+}
+
+.term a.term-user {
+  color: #3fb950;
+}
+
+.term .term-title a {
+  color: inherit;
+}
+
+.term-run {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.term-run:hover,
+.term-run:focus-visible {
+  text-decoration: underline;
+}
+
+.term-noscript {
+  padding: 0 1rem 1rem;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .term {
+    font-size: 0.78rem;
+  }
+
+  .term-input {
+    font-size: 16px;
+  }
+}
+
 /* Contact */
 .contact-list {
   list-style: none;

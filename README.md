@@ -9,6 +9,8 @@ public/
 ├── index.html                 # main page
 ├── 404.html                   # served by Cloudflare Pages for unknown paths
 ├── styles.css
+├── bio.js                     # DNA helix animation + sequence coloring
+├── terminal.js                # interactive terminal that browses GitHub repos
 ├── favicon.svg
 ├── Steve-Cheney-Resume.pdf    # linked from the site; also at /resume and /cv
 ├── _headers                   # security and cache headers (Cloudflare Pages)
@@ -44,7 +46,7 @@ npx wrangler pages deploy public --project-name stevecheney-dev
 
 ## Cache busting
 
-When you change `styles.css` or `bio.js`, bump the `?v=` number on their `<link>`/`<script>` tags in `index.html` (and `404.html`) so browsers fetch the new version.
+When you change `styles.css`, `bio.js`, or `terminal.js`, bump the `?v=` number on their `<link>`/`<script>` tags in `index.html` (and `404.html`) so browsers fetch the new version.
 
 ## Updating the résumé
 

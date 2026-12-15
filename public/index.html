@@ -15,7 +15,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles.css?v=4">
+  <link rel="stylesheet" href="/styles.css?v=8">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -28,7 +28,6 @@
         <li><a href="#experience">experience</a></li>
         <li><a href="#projects">projects</a></li>
         <li><a href="#education">education</a></li>
-        <li><a href="#contact">contact</a></li>
       </ul>
     </nav>
   </header>
@@ -37,7 +36,7 @@
     <section class="hero container" id="about">
       <div class="hero-text">
         <p class="prompt"><span class="accent">$</span> whoami</p>
-        <h1>Steve Cheney</h1>
+        <h1>Steve Cheney, M.S.</h1>
         <p class="tagline">Scientific Software Engineer · Computational Biology</p>
         <p class="lead">
           I build the infrastructure that keeps scientific code fast, reliable, and shippable:
@@ -195,6 +194,23 @@
           <ul class="tags small"><li>Community</li><li>Leadership</li></ul>
         </article>
       </div>
+
+      <div class="term" id="terminal">
+        <div class="term-bar">
+          <span class="term-title"><a href="https://github.com/Steve-Cheney" target="_blank" rel="noopener">github@steve-cheney</a>: ~</span>
+          <span class="term-controls" aria-hidden="true">
+            <span class="term-ctl">&#x2013;</span><span class="term-ctl">&#x25A1;</span><span class="term-ctl term-ctl-close">&#x2715;</span>
+          </span>
+        </div>
+        <div class="term-body" aria-live="polite">
+          <div class="term-output"></div>
+          <div class="term-input-line">
+            <span class="term-prompt"></span>
+            <input class="term-input" type="text" aria-label="Terminal command" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+          </div>
+        </div>
+        <noscript><p class="term-noscript">Enable JavaScript to browse repos here, or visit <a href="https://github.com/Steve-Cheney">github.com/Steve-Cheney</a>.</p></noscript>
+      </div>
     </section>
 
     <section class="container" id="education">
@@ -239,16 +255,6 @@
         </header>
       </article>
     </section>
-
-    <section class="container contact" id="contact">
-      <h2><span class="accent">&gt;</span>contact</h2>
-      <p>Open to conversations about software engineering, cloud infrastructure, and scientific computing.</p>
-      <ul class="contact-list">
-        <li><span class="label">email</span> <a href="mailto:scheney.cb@gmail.com">scheney.cb@gmail.com</a></li>
-        <li><span class="label">github</span> <a href="https://github.com/Steve-Cheney" target="_blank" rel="noopener">github.com/Steve-Cheney</a></li>
-        <li><span class="label">linkedin</span> <a href="https://www.linkedin.com/in/steve-cheney-cb/" target="_blank" rel="noopener">linkedin.com/in/steve-cheney-cb</a></li>
-      </ul>
-    </section>
   </main>
 
   <footer class="site-footer container">
@@ -256,5 +262,6 @@
   </footer>
 
   <script src="/bio.js?v=3" defer></script>
+  <script src="/terminal.js?v=6" defer></script>
 </body>
 </html>
