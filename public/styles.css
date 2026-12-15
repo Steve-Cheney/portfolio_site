@@ -359,6 +359,60 @@ h1 {
   transform: translateY(-1px);
 }
 
+.btn-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-hint {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 5;
+  width: max-content;
+  max-width: calc(42ch + 1.5rem);
+  margin-top: 0.5rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-elev);
+  color: var(--text-muted);
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  line-height: 1.45;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition: opacity 0.15s, transform 0.15s, visibility 0.15s;
+}
+
+/* Invisible bridge so the hint stays open while the pointer moves onto it. */
+.dropdown-hint::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -0.6rem;
+  height: 0.6rem;
+}
+
+.dropdown-hint strong {
+  color: var(--heading);
+}
+
+.dropdown-hint:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+.btn-dropdown:hover .dropdown-hint,
+.btn-dropdown:focus-within .dropdown-hint {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
 .btn-primary {
   background: var(--accent);
   border-color: var(--accent);
