@@ -1,4 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="12" fill="#0d1117"/>
-  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="#3fb950">&gt;_</text>
+  <g stroke-width="3.5" stroke-linecap="round">
+    <line x1="22" y1="14" x2="42" y2="14" stroke="#3fb950"/>
+    <line x1="27" y1="24" x2="37" y2="24" stroke="#58a6ff"/>
+    <line x1="27" y1="40" x2="37" y2="40" stroke="#d29922"/>
+    <line x1="22" y1="50" x2="42" y2="50" stroke="#f85149"/>
+  </g>
+  <g fill="none" stroke="#c9d1d9" stroke-width="3.5" stroke-linecap="round">
+    <path d="M20 8 C20 22, 44 42, 44 56"/>
+    <path d="M44 8 C44 22, 20 42, 20 56"/>
+  </g>
 </svg>
