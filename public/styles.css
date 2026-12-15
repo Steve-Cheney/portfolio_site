@@ -195,36 +195,114 @@ a:hover {
   }
 }
 
-/* Sequence easter egg */
-.seq {
+/* Runnable Python block */
+.py {
   margin: 0 0 1rem;
-  padding: 1rem 1.25rem;
   border: 1px solid var(--border);
-  border-left: 3px solid var(--accent);
   border-radius: 6px;
-  background: var(--bg-elev);
-  overflow-x: auto;
+  overflow: hidden;
+  background: #0d1117;
+  color: #c9d1d9;
+  font-family: var(--mono);
+  font-size: 0.82rem;
 }
 
-.seq pre {
+.py-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.5rem 0 0;
+  background: #161b22;
+  border-bottom: 1px solid #30363d;
+}
+
+.py-file {
+  padding: 0.5rem 1rem;
+  border-top: 2px solid #3fb950;
+  background: #0d1117;
+  color: #e6edf3;
+  font-size: 0.78rem;
+}
+
+.py-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.py-btn {
+  padding: 0.25rem 0.7rem;
+  border: 1px solid #30363d;
+  border-radius: 5px;
+  background: #21262d;
+  color: #c9d1d9;
+  font: inherit;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.py-btn:hover {
+  border-color: #8b949e;
+}
+
+.py-run {
+  border-color: #238636;
+  background: #238636;
+  color: #fff;
+}
+
+.py-run:hover {
+  border-color: #3fb950;
+  background: #2ea043;
+}
+
+.py-run:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.py-code {
   margin: 0;
-  font-family: var(--mono);
-  font-size: 0.85rem;
+  padding: 1rem 1.25rem;
+  overflow-x: auto;
   line-height: 1.6;
-  letter-spacing: 0.04em;
 }
 
-.seq-label,
-.seq-aa {
-  color: var(--text-muted);
+.py-code code {
+  display: block;
+  min-width: max-content;
+  font: inherit;
+  white-space: pre;
 }
 
-.seq figcaption {
-  margin-top: 0.5rem;
-  font-family: var(--mono);
-  font-size: 0.8rem;
-  color: var(--text-muted);
+.py-com { color: #8b949e; font-style: italic; }
+.py-str { color: #a5d6ff; }
+.py-kw { color: #ff7b72; }
+.py-builtin { color: #ffa657; }
+.py-num { color: #79c0ff; }
+.py-fn { color: #d2a8ff; }
+
+.py .nt-a { color: #3fb950; }
+.py .nt-t { color: #f85149; }
+.py .nt-g { color: #d29922; }
+.py .nt-c { color: #58a6ff; }
+
+.py-output {
+  max-height: 14rem;
+  overflow: auto;
+  border-top: 1px solid #30363d;
+  background: #010409;
 }
+
+.py-output pre {
+  margin: 0;
+  padding: 0.75rem 1.25rem;
+  font: inherit;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+
+.py-prompt { color: #3fb950; }
+.py-dim { color: #8b949e; }
 
 .prompt {
   font-family: var(--mono);

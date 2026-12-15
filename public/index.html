@@ -15,7 +15,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles.css?v=9">
+  <link rel="stylesheet" href="/styles.css?v=11">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -25,6 +25,7 @@
       <a class="logo" href="/">~/steve<span class="accent">cheney</span>.dev</a>
       <ul class="nav-links">
         <li><a href="#about">about</a></li>
+        <li><a href="#stack">stack</a></li>
         <li><a href="#experience">experience</a></li>
         <li><a href="#projects">projects</a></li>
         <li><a href="#education">education</a></li>
@@ -55,15 +56,7 @@
       <svg id="helix" class="helix" role="img" aria-label="Animated DNA double helix"></svg>
     </section>
 
-    <div class="container">
-      <figure class="seq" aria-label="DNA sequence that translates to the protein MSTEVECHENEY">
-        <pre><span class="seq-label">5'</span> <span class="seq-dna">ATG TCT ACT GAA GTT GAG TGT CAT GAA AAT GAG TAT TAA</span> <span class="seq-label">3'</span>
-   <span class="seq-aa"> M   S   T   E   V   E   C   H   E   N   E   Y   * </span></pre>
-        <figcaption># translate(seq) → <span class="accent">M·STEVE·CHENEY·stop</span></figcaption>
-      </figure>
-    </div>
-
-    <section class="container" id="skills">
+    <section class="container" id="stack">
       <h2><span class="accent">&gt;</span>stack</h2>
       <div class="stack-groups">
         <div>
@@ -95,6 +88,44 @@
         </div>
       </div>
     </section>
+
+    <div class="container">
+      <div class="py" id="py-runner">
+        <div class="py-bar">
+          <span class="py-file">translate.py</span>
+          <span class="py-actions">
+            <button type="button" class="py-btn py-copy">copy</button>
+            <button type="button" class="py-btn py-run">&#x25B6; Run</button>
+          </span>
+        </div>
+        <pre class="py-code"><code># Translate DNA into protein using the standard genetic code
+bases = "TCAG"
+codons = [a + b + c for a in bases for b in bases for c in bases]
+amino_acids = "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG"
+genetic_code = dict(zip(codons, amino_acids))
+
+dna = "ATGTCTACTGAAGTTGAGTGTCATGAAAATGAGTATTAA"
+
+
+def translate(seq):
+    protein = ""
+    for i in range(0, len(seq) - 2, 3):
+        amino_acid = genetic_code[seq[i:i + 3]]
+        if amino_acid == "*":
+            break
+        protein += amino_acid
+    return protein
+
+
+print("5'", " ".join(dna[i:i + 3] for i in range(0, len(dna), 3)), "3'")
+print("->", translate(dna))</code></pre>
+        <div class="py-output" aria-live="polite" hidden><pre></pre></div>
+        <template class="py-expected">
+5' ATG TCT ACT GAA GTT GAG TGT CAT GAA AAT GAG TAT TAA 3'
+-> MSTEVECHENEY
+</template>
+      </div>
+    </div>
 
     <section class="container" id="experience">
       <h2><span class="accent">&gt;</span>experience</h2>
@@ -263,7 +294,8 @@
 
   <a class="to-top" href="#" aria-label="Back to top">&#x2191; top</a>
 
-  <script src="/bio.js?v=4" defer></script>
+  <script src="/bio.js?v=5" defer></script>
   <script src="/terminal.js?v=6" defer></script>
+  <script src="/pyrun.js?v=2" defer></script>
 </body>
 </html>

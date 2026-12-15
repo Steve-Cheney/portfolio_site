@@ -18,23 +18,6 @@
     });
   }
 
-  // Wrap each nucleotide in a span so CSS can color it.
-  document.querySelectorAll(".seq-dna").forEach(function (el) {
-    var text = el.textContent;
-    el.textContent = "";
-    for (var i = 0; i < text.length; i++) {
-      var ch = text[i];
-      if ("ATGC".indexOf(ch) !== -1) {
-        var span = document.createElement("span");
-        span.className = "nt-" + ch.toLowerCase();
-        span.textContent = ch;
-        el.appendChild(span);
-      } else {
-        el.appendChild(document.createTextNode(ch));
-      }
-    }
-  });
-
   var svg = document.getElementById("helix");
   if (!svg) return;
 
