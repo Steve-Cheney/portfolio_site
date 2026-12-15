@@ -42,6 +42,10 @@ Alternatively, deploy from the command line with Wrangler:
 npx wrangler pages deploy public --project-name stevecheney-dev
 ```
 
+## Cache busting
+
+When you change `styles.css` or `bio.js`, bump the `?v=` number on their `<link>`/`<script>` tags in `index.html` (and `404.html`) so browsers fetch the new version.
+
 ## Updating the résumé
 
 Replace `public/Steve-Cheney-Resume.pdf` with the new PDF (keep the filename) and update the matching sections in `public/index.html`.

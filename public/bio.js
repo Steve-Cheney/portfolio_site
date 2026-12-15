@@ -35,6 +35,8 @@
   var SEQ = "ATGTCTACTGAAGTTGAGTGTCATGAAAATGAGTATTAA";
 
   svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+  svg.setAttribute("width", W);
+  svg.setAttribute("height", H);
 
   function el(name, cls) {
     var node = document.createElementNS(NS, name);
